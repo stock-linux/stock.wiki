@@ -1,7 +1,7 @@
 - [Install Stock]()
 - Contribute to Stock
   - [Prerequisites]()
-  - [Create of update packages](https://github.com/stock-linux/stock/wiki/Create-update-packages)
+  - [Create or update packages](https://github.com/stock-linux/stock/wiki/Create-update-packages)
   - [Translate]()
   - [Create pull requests]()
   - [Test the system]()
