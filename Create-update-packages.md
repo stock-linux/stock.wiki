@@ -18,7 +18,7 @@ git curl make
 Install the [stock-packaging](https://github.com/stock-linux/stock-packaging) tool suite.
 ```
 git clone https://github.com/stock-linux/stock-packaging && cd stock-packaging
-sudo make
+sudo make install
 ```
 Now you should have `hazel` and `squirrel` in your PATH.
 
