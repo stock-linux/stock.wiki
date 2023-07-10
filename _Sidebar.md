@@ -1,4 +1,4 @@
-- [Install Stock]()
+- [Install Stock](https://github.com/stock-linux/stock/wiki/Installation-manual)
 - Contribute to Stock
   - [Prerequisites](https://github.com/stock-linux/stock/wiki/prerequisites)
   - [Create or update packages](https://github.com/stock-linux/stock/wiki/create-or-update-packages)
