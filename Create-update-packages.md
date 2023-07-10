@@ -1,6 +1,6 @@
 # How to create or update packages
 
-**Basic git knowledge is require**
+**Basic git knowledge is required**
 
 Tips:
 
