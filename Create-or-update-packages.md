@@ -1,26 +1,50 @@
 # How to create or update packages
 
-**Basic git knowledge is required**
+Basic to intermediate `git` and `bash` knowledge is required.
+
+## To see first
+- [Prerequisites](https://github.com/stock-linux/stock/wiki/Prerequisites)
+- [Hazel documentation]()
+- Basic bash
+- Basic git
 
 Tips:
 
 > A `stock-linux` folder can contain all of the things reladed to stock-linux.
 
-## What you need
+## Recipe explanation
 
-You need to have the following packages installed:
-```
-git curl make
+### Structure and variables
+A recipe is ordered like so:
+```sh
+name=
+version=
+release=
+description=
+source=
+packager=
+makedepends=
+# Some functions, for later
 ```
 
-## Installing the tools
+What is what ?
+- `name`: Name of the package
+- `version`: Version of the package
+- `release`: Revision of the package at the version $version
+- `description`: Description of the package
+- `source`: Source URL
+- `packager`: Packager of the package; your name/pseudo
+- `makedepends`: Packages needed to build the package
 
-Install the [stock-packaging](https://github.com/stock-linux/stock-packaging) tool suite.
-```
-git clone https://github.com/stock-linux/stock-packaging && cd stock-packaging
-sudo make install
-```
-Now you should have `hazel` and `squirrel` in your PATH.
+### Build-in and to-build functions
+
+You have the following functions that can be created:
+- `unpack`: Called when `hazel` unpack the source. To use if the source got some issues when unpacking it.
+- `pre_build`: Called before build.
+- `build` (**needed**): Called at build time. To build the package.
+  - `build_python`: Callable from the `receipe` in `build` function. To build python modules that respect the standards. Already created, just specify it
+  - `build_meson`: Callable from the `receipe` in `build` function. To build meson packages that respect standards. Already created, just specify it
+- `post_build`: Called after the end of the build. To configure some files if needed for instance.
 
 ## Fork the packages repo
 
@@ -59,38 +83,6 @@ git rebase origin/testing
 ```
 
 ## Create a package
-### Recipe organization
-
-A recipe is ordered like so:
-```sh
-name=
-version=
-release=
-description=
-source=
-packager=
-makedepends=
-# Some functions, for later
-```
-
-What is what ?
-- `name`: Name of the package
-- `version`: Version of the package
-- `release`: Revision of the package at the version $version
-- `description`: Description of the package
-- `source`: Source URL
-- `packager`: Packager of the package; your name/pseudo
-- `makedepends`: Packages needed to build the package
-
-### Recipe functions
-
-You have the following functions that can be created:
-- `unpack`: If the source got some issues when unpacking it
-- `pre_build`: Before build
-- `build` (**needed**): To build the package
-  - `build_python`: To build python modules that respect the standards. Already created, just specify it
-  - `build_meson`: To build meson packages that respect standards. Already created, just specify it
-- `post_build`: To configure some files if needed
 
 ### Making the recipe
 
