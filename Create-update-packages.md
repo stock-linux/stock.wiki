@@ -152,10 +152,6 @@ For update
 Update <package>-<old_version> to <version>
 ```
 
-### Joined file
-
-Join the package file situated in `~/hazel/root/build/<package>-<version>.tar.zst`
-
 ### Linked issues
 
 Link any issue in rapport with adding this package
