@@ -128,7 +128,7 @@ If you have any error, read the output and the logs located in `~/hazel/logs/<pa
 Launch `hazel <package> <new_version>`
 
 ### Fix a current version
-First, take a look at [recipe-organizarion]().
+First, take a look at [recipe-organizarion](#recipe-organization).
 Apply your changes, increment the variable `<release>` by 1 and build the package.
 
 ## Testing the packages
