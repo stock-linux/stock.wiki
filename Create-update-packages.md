@@ -24,7 +24,7 @@ Now you should have `hazel` and `squirrel` in your PATH.
 
 ## Fork the packages repo
 
-There is two ways: GUI and CLI.
+There are two ways: GUI and CLI.
 
 ### GUI
 
