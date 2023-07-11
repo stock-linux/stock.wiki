@@ -1,5 +1,12 @@
 # Testing the system: tools and packages
 
+Basic to intermediate linux and github knowledge is requied.
+
+To see first:
+- [squirrel](https://github.com/stock-linux/stock/wiki/squirrel)
+- [hazel](https://github.com/stock-linux/stock/wiki/hazel)
+- [install manual](https://github.com/stock-linux/stock/wiki/install-manual)
+
 ## Testing the tools
 
 You can test the multiple tools of Stock Linux: [the installer](https://github.com/stock-linux/installer), [squirrel](https://github.com/stock-linux/stock-packaging/tree/main/scripts/squirrel) and [hazel](https://github.com/stock-linux/stock-packaging/tree/main/scripts/hazel). You can test new/old functions, and report any bug or wanted feature into the issues page of the repo following the default template.
