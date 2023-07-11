@@ -1,6 +1,6 @@
 # How to create or update packages
 
-Basic to intermediate `git` and `bash` knowledge is required.
+Basic to intermediate `git` and `bash` knowledge, intermediate to expert linux knowledge is required.
 
 ## To see first
 - [Prerequisites](https://github.com/stock-linux/stock/wiki/Prerequisites)
