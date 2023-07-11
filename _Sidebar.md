@@ -3,7 +3,7 @@
   - [Prerequisites](https://github.com/stock-linux/stock/wiki/prerequisites)
   - [Create or update packages](https://github.com/stock-linux/stock/wiki/create-or-update-packages)
   - [Translate]()
-  - [Test the system](https://github.com/stock-linux/stock/wiki/gesting-the-system)
+  - [Test the system](https://github.com/stock-linux/stock/wiki/testing-the-system)
 - Tools
   - [Squirrel](https://github.com/stock-linux/stock/wiki/squirrel)
   - [Hazel]()
